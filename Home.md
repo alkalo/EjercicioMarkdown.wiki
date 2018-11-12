@@ -10,8 +10,8 @@
 
 
 ***
-|       |      | Mapas|        |          |
-|-------|------|--------|--------|----------|
+|       |      | Mapas|        |
+|-------|------|--------|--------|
 | [![Chunjo](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOn.png)](Chunjo)      | [![Jinno](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOs.png)](Jinno)     | [![Shinsoo](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOl.png)](Shinsoo)       | [![Zona Neutral](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOc.png)](Zona Neutral)       |
 | Chunjo| Jinno| Shinsoo| Zona Neutral |
 

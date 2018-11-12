@@ -3,5 +3,5 @@
 
 |       |      | Calses |        |          |
 |-------|------|--------|--------|----------|
-| ![Ninja](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOn.png)      | ![Ninja](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOs.png)     | ![Ninja](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOl.png)       | ![Ninja](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOc.png)       | ![Ninja](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOg.png)         |
+| ![Ninja](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOn.png)(Ninja)      | ![Sura](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOs.png)     | ![Licano](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOl.png)       | ![Chaman](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOc.png)       | ![Guerrero](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOg.png)         |
 | Ninja | sura | Licano | Chaman | Guerrero |

@@ -10,11 +10,8 @@
 
 
 ***
-|       |      | Mapas|        |
-|-------|------|--------|--------|
-| [![Chunjo](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/chunjo.png)](Chunjo)
-      | [![Jinno](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/jinno.png)](Jinno) 
-      | [![Shinsoo ](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/shinso.png)](Shinsoo ) 
-      | [![Zona Neutral](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/zonaneutra.png)](Zona Neutral)       |
-| Chunjo | Jinno | Shinsoo | Zona Neutral |
+|       |      | Mapas|        |          |
+|-------|------|--------|--------|----------|
+| [![Chunjo](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOn.png)](Chunjo)      | [![Jinno](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOs.png)](Jinno)     | [![Shinsoo](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOl.png)](Shinsoo)       | [![Zona Neutral](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOc.png)](Zona Neutral)       |
+| Chunjo| Jinno| Shinsoo| Zona Neutral |
 

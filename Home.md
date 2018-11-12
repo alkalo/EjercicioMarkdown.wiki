@@ -10,8 +10,8 @@
 
 
 ***
-|       |      | Clases |        |
+|       |      | Mapas|        |
 |-------|------|--------|--------|
-| [![Ninja](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOn.png)](Ninja)      | [![Licano](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOl.png)](Licano)       | [![Chaman](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOc.png)](Chaman)       | [![Guerrero](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOg.png)](Guerrero)         |
-| Ninja | Sura | Licano | Chaman |
+| [![Ninja](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/chunjo.png)](Chunjo)      | [![Licano](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/jinno.png)](Jinno)       | [![Chaman](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/shinso.png)](Shinsoo )       | [![Guerrero](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/zonaneutra.png)](Zona Neutral)         |
+| Chunjo | Jinno | Shinsoo | Zona Neutral |
 

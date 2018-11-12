@@ -3,15 +3,15 @@
 
 ***
 
-|       |      | Clases |        |
-|-------|------|--------|--------|
+|       |      | Clases |        |          |
+|-------|------|--------|--------|----------|
 | [![Ninja](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOn.png)](Ninja)      | [![Sura](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOs.png)](Sura)     | [![Licano](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOl.png)](Licano)       | [![Chaman](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOc.png)](Chaman)       | [![Guerrero](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOg.png)](Guerrero)         |
 | Ninja | Sura | Licano | Chaman | Guerrero |
 
 
 ***
-|       |      | Clases |        |          |
-|-------|------|--------|--------|----------|
+|       |      | Clases |        |
+|-------|------|--------|--------|
 | [![Ninja](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOn.png)](Ninja)      | [![Licano](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOl.png)](Licano)       | [![Chaman](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOc.png)](Chaman)       | [![Guerrero](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOg.png)](Guerrero)         |
 | Ninja | Sura | Licano | Chaman |
 

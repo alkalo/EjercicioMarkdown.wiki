@@ -10,3 +10,8 @@
 
 
 ***
+|       |      | Clases |        |          |
+|-------|------|--------|--------|----------|
+| [![Ninja](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOn.png)](Ninja)      | [![Licano](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOl.png)](Licano)       | [![Chaman](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOc.png)](Chaman)       | [![Guerrero](https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOg.png)](Guerrero)         |
+| Ninja | Sura | Licano | Chaman |
+

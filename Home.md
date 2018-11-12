@@ -3,5 +3,5 @@
 
 |       |      | Calses |        |          |
 |-------|------|--------|--------|----------|
-| (https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOn.png)      |      |        |        |          |
+| !(https://github.com/alkalo/EjercicioMarkdown/blob/master/WikiResoruces/90px-ICOn.png)      |      |        |        |          |
 | Ninja | sura | Licano | Chaman | Guerrero |

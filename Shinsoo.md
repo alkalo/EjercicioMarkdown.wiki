@@ -1,0 +1,3 @@
+El Imperio Shinsoo está localizado en la parte meridional del continente. La actividad principal de su población es el comercio.
+
+Fundado, tras la desitegración del imperio anterior, por Yoon-Yoing, el comercio con el este se transformó rápidamente en una disposición provechosa. Shinsoo tiene conflictos con el imperio occidental y la ruta de comercio puede ser peligrosa. Cuando reconocieron la amenaza de las Piedras Metin, los mercaderes se armaron. Su meta es defenderse de los ataques occidentales, reabrir la ruta de comercio y reunificar el anterior imperio bajo su Emperador.
